@@ -79,6 +79,7 @@ def main() -> None:
     keystore = Path(tempfile.mkdtemp()) / "anime.jks"
     key = signing_key(keystore, args.temp_key)
     jars = args.repo_dir / "jars"
+    icons = args.repo_dir / "icon"
     index_path = args.repo_dir / "index.json"
 
     index = {"signingKey": key, "name": args.name, "extensionList": {"extensions": []}}
@@ -89,12 +90,14 @@ def main() -> None:
     if args.full or not any(index["extensionList"]["extensions"]):
         shutil.rmtree(jars, ignore_errors=True)
     jars.mkdir(parents=True, exist_ok=True)
+    icons.mkdir(parents=True, exist_ok=True)
     entries = index["extensionList"]["extensions"]
 
     def drop(pkg_suffix: str) -> None:
         for e in [e for e in entries if e["packageName"].endswith("." + pkg_suffix)]:
             entries.remove(e)
             (jars / Path(e["resources"]["jarUrl"]).name).unlink(missing_ok=True)
+            (icons / f"{e['packageName']}.png").unlink(missing_ok=True)
 
     for gone in json.loads(args.delete):
         drop(gone)
@@ -105,6 +108,9 @@ def main() -> None:
         drop(folder.name)
         entry = build_jar(folder, jars, keystore)
         entry["resources"]["jarUrl"] = f"{args.base_url}/jars/{entry['resources']['jarUrl']}"
+        if (folder / "icon.png").exists():
+            shutil.copy(folder / "icon.png", icons / f"{entry['packageName']}.png")
+            entry["resources"]["iconUrl"] = f"{args.base_url}/icon/{entry['packageName']}.png"
         entries.append(entry)
         built += 1
     entries.sort(key=lambda e: e["name"].lower())
@@ -113,6 +119,11 @@ def main() -> None:
     for jar in jars.glob("*.jar"):
         if jar.name not in listed:
             jar.unlink()
+    # Only icons the index lists stay on disk.
+    shown = {Path(e["resources"]["iconUrl"]).name for e in entries if e["resources"].get("iconUrl")}
+    for icon in icons.glob("*.png"):
+        if icon.name not in shown:
+            icon.unlink()
     index_path.write_text(json.dumps(index, indent=1))
     print(f"signing key {key}\n{built} jars built, {len(entries)} listed")
 
