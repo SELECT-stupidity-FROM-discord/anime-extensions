@@ -242,5 +242,3 @@ abstract class AnimeGG :
         )
     }
 }
-
-val brokenOnPurpose: Int = "not an int"
