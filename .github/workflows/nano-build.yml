@@ -1,0 +1,179 @@
+# Builds the extensions that changed as jars Nano's host loads directly, and publishes them with an index.
+#
+# From master it publishes to the `repo` branch, signed with the NANO_ANIME_KEYSTORE secret. Any other branch
+# publishes to `repo-test` with a throwaway key, so it can be tried without touching what people have pinned.
+name: Nano JARs
+
+on:
+  push:
+    branches: [master, nano-ci]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+    inputs:
+      full_rebuild:
+        description: Rebuild every extension instead of only what changed since the last successful run
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: nano-build-${{ github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  CI_CHUNK_SIZE: 15
+  PUBLISH_BRANCH: ${{ github.ref_name == 'master' && 'repo' || 'repo-test' }}
+
+jobs:
+  prepare:
+    name: Work out what to build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      delete: ${{ steps.matrix.outputs.delete }}
+      full_rebuild: ${{ steps.matrix.outputs.full_rebuild }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - id: base
+        name: Find the last successful run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FULL_REBUILD: ${{ inputs.full_rebuild }}
+        run: |
+          empty_tree=$(git hash-object -t tree /dev/null)
+          if [ "$FULL_REBUILD" = "true" ]; then
+            sha=$empty_tree
+          else
+            sha=$(python ./.github/scripts/find-base-sha.py nano-build.yml)
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - id: matrix
+        name: List the extensions to build
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+        run: python ./.github/nano/matrix.py "$BASE_SHA"
+
+  build:
+    name: Build (${{ matrix.chunk.number }})
+    needs: prepare
+    if: ${{ toJson(fromJson(needs.prepare.outputs.matrix).chunk) != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          java-version: 25
+          distribution: temurin
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          cache-read-only: ${{ matrix.chunk.number > 1 }}
+
+      - name: Build the jars
+        env:
+          MODULES: ${{ join(matrix.chunk.modules, ' ') }}
+          TMDB_API: ${{ secrets.TMDB_API }}
+          WYZIE_API: ${{ secrets.WYZIE_API }}
+        run: |
+          tasks=""
+          for m in $MODULES; do tasks="$tasks $m:nanoJar"; done
+          # A module that fails to build is reported below, and must not stop the others.
+          ./gradlew -I .github/nano/nano-jar.init.gradle.kts --no-configuration-cache --continue $tasks || true
+
+      - name: Collect what built
+        env:
+          MODULES: ${{ join(matrix.chunk.modules, ' ') }}
+        run: |
+          mkdir -p out
+          for m in $MODULES; do
+            dir=$(echo "${m#:}" | tr ':' '/')
+            name=$(echo "$m" | cut -d: -f3,4 | tr ':' '.')
+            if [ -f "$dir/build/nano/extension.jar" ]; then
+              mkdir -p "out/$name"
+              cp "$dir/build/nano/extension.jar" "$dir/build/keiyoushi-source-info.json" "$dir/build/generated/manifests/generateExtensionManifest/AndroidManifest.xml" "out/$name/"
+            else
+              echo "::warning title=Did not build::$m"
+            fi
+          done
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: nano-${{ matrix.chunk.number }}
+          path: out/
+          retention-days: 1
+          if-no-files-found: ignore
+
+  publish:
+    name: Publish
+    needs: [prepare, build]
+    if: ${{ !cancelled() && needs.prepare.result == 'success' && contains(fromJSON('["success","skipped"]'), needs.build.result) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: nano-publish-${{ github.ref_name }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: src
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        continue-on-error: true
+        with:
+          pattern: nano-*
+          merge-multiple: true
+          path: artifacts
+
+      - name: Update the ${{ env.PUBLISH_BRANCH }} branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NANO_ANIME_KEYSTORE: ${{ secrets.NANO_ANIME_KEYSTORE }}
+          DELETE: ${{ needs.prepare.outputs.delete }}
+          FULL_REBUILD: ${{ needs.prepare.outputs.full_rebuild }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" "$PUBLISH_BRANCH" > /dev/null; then
+            git clone -q --depth 1 --branch "$PUBLISH_BRANCH" "$url" pub
+          else
+            git init -q pub
+            git -C pub remote add origin "$url"
+          fi
+
+          flags=""
+          [ "$FULL_REBUILD" = "true" ] && flags="$flags --full"
+          [ "$PUBLISH_BRANCH" != "repo" ] && flags="$flags --temp-key"
+          python3 src/.github/nano/package.py --artifacts artifacts --repo-dir pub \
+            --base-url "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${PUBLISH_BRANCH}" \
+            --delete "$DELETE" --name "Nano anime extensions" $flags
+
+          cd pub
+          if [ -z "$(git status --porcelain)" ]; then echo "nothing changed"; exit 0; fi
+          # One commit only: the jars are binaries and history would grow with every rebuild.
+          git config user.name "nano-jars"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -q --orphan snapshot
+          git add -A
+          git commit -qm "Extensions built from ${GITHUB_SHA::7}"
+          git push -f origin "snapshot:${PUBLISH_BRANCH}"
