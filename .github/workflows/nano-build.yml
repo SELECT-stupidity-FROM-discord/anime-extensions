@@ -99,20 +99,40 @@ jobs:
           # A module that fails to build is reported below, and must not stop the others.
           ./gradlew -I .github/nano/nano-jar.init.gradle.kts --no-configuration-cache --continue $tasks || true
 
-      - name: Collect what built
+      - name: Collect what built, retrying what didn't
         env:
           MODULES: ${{ join(matrix.chunk.modules, ' ') }}
+          CHUNK: ${{ matrix.chunk.number }}
+          TMDB_API: ${{ secrets.TMDB_API }}
+          WYZIE_API: ${{ secrets.WYZIE_API }}
         run: |
           mkdir -p out
-          for m in $MODULES; do
-            dir=$(echo "${m#:}" | tr ':' '/')
-            name=$(echo "$m" | cut -d: -f3,4 | tr ':' '.')
-            if [ -f "$dir/build/nano/extension.jar" ]; then
-              mkdir -p "out/$name"
-              cp "$dir/build/nano/extension.jar" "$dir/build/keiyoushi-source-info.json" "$dir/build/generated/manifests/generateExtensionManifest/AndroidManifest.xml" "out/$name/"
-            else
-              echo "::warning title=Did not build::$m"
-            fi
+          collect() {
+            missing=""
+            for m in $MODULES; do
+              dir=$(echo "${m#:}" | tr ':' '/')
+              name=$(echo "$m" | cut -d: -f3,4 | tr ':' '.')
+              if [ -f "$dir/build/nano/extension.jar" ]; then
+                mkdir -p "out/$name"
+                cp "$dir/build/nano/extension.jar" "$dir/build/keiyoushi-source-info.json" "$dir/build/generated/manifests/generateExtensionManifest/AndroidManifest.xml" "out/$name/"
+              else
+                missing="$missing $m"
+              fi
+            done
+          }
+          collect
+          if [ -n "$missing" ]; then
+            echo "Retrying once:$missing"
+            tasks=""
+            for m in $missing; do tasks="$tasks $m:nanoJar"; done
+            ./gradlew -I .github/nano/nano-jar.init.gradle.kts --no-configuration-cache --continue $tasks || true
+            MODULES="$missing"
+            collect
+          fi
+          # Listed here, and reported by the publish job.
+          for m in $missing; do
+            echo "::warning title=Did not build::$m"
+            echo "$m" >> "out/failed-$CHUNK.txt"
           done
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -177,3 +197,44 @@ jobs:
           git add -A
           git commit -qm "Extensions built from ${GITHUB_SHA::7}"
           git push -f origin "snapshot:${PUBLISH_BRANCH}"
+
+      - name: Tell Discord about extensions that failed
+        if: ${{ !cancelled() }}
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          failed=$(cat artifacts/failed-*.txt 2>/dev/null | sort -u | sed 's/^:src://; s/:/./' | tr '\n' ' ')
+          [ -z "$failed" ] && exit 0
+          echo "::warning title=Extensions failed to build::$failed"
+          if [ -z "$WEBHOOK" ]; then
+            echo "DISCORD_WEBHOOK_URL is not set, so no alert was sent"
+            exit 0
+          fi
+          export FAILED="$failed"
+          python3 src/.github/nano/discord.py
+
+  alert:
+    name: Alert on a failed run
+    needs: [prepare, build, publish]
+    if: ${{ always() && contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Tell Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          RUN_FAILED: "1"
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "DISCORD_WEBHOOK_URL is not set, so no alert was sent"
+            exit 0
+          fi
+          python3 .github/nano/discord.py
