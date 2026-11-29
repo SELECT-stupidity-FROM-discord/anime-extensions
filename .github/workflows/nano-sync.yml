@@ -1,0 +1,59 @@
+# Keeps this fork current with upstream. The push this makes starts Nano JARs, which builds only what changed.
+#
+# Needs the NANO_SYNC_TOKEN secret, a personal access token with the repo and workflow scopes: the default
+# token can't push upstream's workflow changes, and a push it makes doesn't start other workflows.
+name: Sync upstream
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: nano-sync
+  cancel-in-progress: false
+
+env:
+  UPSTREAM: https://github.com/yuzono/anime-extensions.git
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the token
+        env:
+          TOKEN: ${{ secrets.NANO_SYNC_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::Set the NANO_SYNC_TOKEN secret to a personal access token with the repo and workflow scopes"
+            exit 1
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Merge upstream master
+        env:
+          TOKEN: ${{ secrets.NANO_SYNC_TOKEN }}
+        run: |
+          git remote add upstream "$UPSTREAM"
+          git fetch -q upstream master
+          if git merge-base --is-ancestor upstream/master HEAD; then
+            echo "up to date"
+            exit 0
+          fi
+          git config user.name "nano-sync"
+          git config user.email "actions@users.noreply.github.com"
+          if ! git merge --no-edit upstream/master; then
+            git merge --abort
+            echo "::error::Merging upstream conflicts with this fork's own files"
+            exit 1
+          fi
+          # The token is only used for this push, so it never lands in .git/config.
+          git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:master
