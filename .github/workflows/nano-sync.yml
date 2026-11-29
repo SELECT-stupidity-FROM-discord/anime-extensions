@@ -36,9 +36,11 @@ jobs:
         with:
           ref: master
           fetch-depth: 0
-          token: ${{ secrets.NANO_SYNC_TOKEN }}
+          persist-credentials: false
 
       - name: Merge upstream master
+        env:
+          TOKEN: ${{ secrets.NANO_SYNC_TOKEN }}
         run: |
           git remote add upstream "$UPSTREAM"
           git fetch -q upstream master
@@ -53,4 +55,5 @@ jobs:
             echo "::error::Merging upstream conflicts with this fork's own files"
             exit 1
           fi
-          git push origin HEAD:master
+          # The token is only used for this push, so it never lands in .git/config.
+          git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:master
