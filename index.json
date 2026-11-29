@@ -1,0 +1,3668 @@
+{
+ "signingKey": "021937501adbb3dfebe278e3d048235e9058c10050ff6622ce3bcb5520524803",
+ "name": "Nano anime extensions",
+ "extensionList": {
+  "extensions": [
+   {
+    "name": "123Anime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.onetwothreeanime",
+    "versionName": "14.5",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "9168084761765988435",
+      "name": "123Anime",
+      "language": "en",
+      "baseUrl": "https://123animehub.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.onetwothreeanime-14.5.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.onetwothreeanime.png"
+    }
+   },
+   {
+    "name": "Anikage",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.anikage",
+    "versionName": "14.10",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "975930199828232260",
+      "name": "Anikage",
+      "language": "en",
+      "baseUrl": "https://anikage.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.anikage-14.10.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.anikage.png"
+    }
+   },
+   {
+    "name": "Anime Blkom",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.animeblkom",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5743347900850233900",
+      "name": "\u0623\u0646\u0645\u064a \u0628\u0627\u0644\u0643\u0648\u0645",
+      "language": "ar",
+      "baseUrl": "https://animeblkom.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.animeblkom-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.animeblkom.png"
+    }
+   },
+   {
+    "name": "Anime Saturn",
+    "packageName": "eu.kanade.tachiyomi.animeextension.it.animesaturn",
+    "versionName": "14.16",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1863212142777957799",
+      "name": "AnimeSaturn",
+      "language": "it",
+      "baseUrl": "https://animesaturn.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.it.animesaturn-14.16.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.it.animesaturn.png"
+    }
+   },
+   {
+    "name": "Anime Srbija",
+    "packageName": "eu.kanade.tachiyomi.animeextension.sr.animesrbija",
+    "versionName": "14.26",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "789279548118486310",
+      "name": "Anime Srbija",
+      "language": "sr",
+      "baseUrl": "https://www.animesrbija.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.sr.animesrbija-14.26.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.sr.animesrbija.png"
+    }
+   },
+   {
+    "name": "Anime-Base",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.animebase",
+    "versionName": "14.49",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "891780646468545269",
+      "name": "Anime-Base",
+      "language": "de",
+      "baseUrl": "https://anime-base.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.animebase-14.49.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.animebase.png"
+    }
+   },
+   {
+    "name": "Anime-Loads",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.animeloads",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "655155856096",
+      "name": "Anime-Loads",
+      "language": "de",
+      "baseUrl": "https://www.anime-loads.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.animeloads-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.animeloads.png"
+    }
+   },
+   {
+    "name": "Anime-Stream",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.animestream",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "314593699490737069",
+      "name": "Anime-Stream",
+      "language": "de",
+      "baseUrl": "https://anime-stream.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.animestream-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.animestream.png"
+    }
+   },
+   {
+    "name": "Anime1.me",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.anime1",
+    "versionName": "14.5",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8121834351495460193",
+      "name": "Anime1.me",
+      "language": "zh-hant",
+      "baseUrl": "https://anime1.me"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.anime1-14.5.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.anime1.png"
+    }
+   },
+   {
+    "name": "Anime4up",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.anime4up",
+    "versionName": "14.82",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "528782559387795213",
+      "name": "Anime4Up",
+      "language": "ar",
+      "baseUrl": "https://w1.anime4up.rest"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.anime4up-14.82.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.anime4up.png"
+    }
+   },
+   {
+    "name": "AnimeBalkan",
+    "packageName": "eu.kanade.tachiyomi.animeextension.sr.animebalkan",
+    "versionName": "14.20",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1322485891319274755",
+      "name": "AnimeBalkan",
+      "language": "sr",
+      "baseUrl": "https://animebalkan.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.sr.animebalkan-14.20.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.sr.animebalkan.png"
+    }
+   },
+   {
+    "name": "AnimeBum",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animebum",
+    "versionName": "14.24",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8233706727551070437",
+      "name": "AnimeBum",
+      "language": "es",
+      "baseUrl": "https://www.animebum.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animebum-14.24.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animebum.png"
+    }
+   },
+   {
+    "name": "AnimeGG",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.animegg",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2247987965040486818",
+      "name": "AnimeGG",
+      "language": "en",
+      "baseUrl": "https://www.animegg.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.animegg-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.animegg.png"
+    }
+   },
+   {
+    "name": "Animeiat",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.animeiat",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7117595939095792520",
+      "name": "Animeiat",
+      "language": "ar",
+      "baseUrl": "https://api.animeiat.co/v1"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.animeiat-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.animeiat.png"
+    }
+   },
+   {
+    "name": "AnimeIndo",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2019695674801188380",
+      "name": "AnimeIndo",
+      "language": "id",
+      "baseUrl": "https://animeindo.skin"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.animeindo-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.animeindo.png"
+    }
+   },
+   {
+    "name": "AnimeKhor",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.animekhor",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2156984402743841841",
+      "name": "AnimeKhor",
+      "language": "en",
+      "baseUrl": "https://animekhor.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.animekhor-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.animekhor.png"
+    }
+   },
+   {
+    "name": "AnimeLatinoHD",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animelatinohd",
+    "versionName": "14.58",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5412136569974245348",
+      "name": "AnimeLatinoHD",
+      "language": "es",
+      "baseUrl": "https://www.animelatinohd.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animelatinohd-14.58.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animelatinohd.png"
+    }
+   },
+   {
+    "name": "AnimeLek",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.animelek",
+    "versionName": "14.42",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "735529755877348598",
+      "name": "AnimeLek",
+      "language": "ar",
+      "baseUrl": "https://animelek.me"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.animelek-14.42.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.animelek.png"
+    }
+   },
+   {
+    "name": "Animeler",
+    "packageName": "eu.kanade.tachiyomi.animeextension.tr.animeler",
+    "versionName": "14.39",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6594370763071208431",
+      "name": "Animeler",
+      "language": "tr",
+      "baseUrl": "https://animeler.pw"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.tr.animeler-14.39.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.tr.animeler.png"
+    }
+   },
+   {
+    "name": "Animelib",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ru.animelib",
+    "versionName": "14.20",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1484002441113474607",
+      "name": "Animelib",
+      "language": "ru",
+      "baseUrl": "https://animelib.org/ru"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ru.animelib-14.20.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ru.animelib.png"
+    }
+   },
+   {
+    "name": "AnimeMovil",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animemovil",
+    "versionName": "14.52",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3892773447316414021",
+      "name": "AnimeMovil",
+      "language": "es",
+      "baseUrl": "https://animemeow.xyz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animemovil-14.52.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animemovil.png"
+    }
+   },
+   {
+    "name": "Animenix",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animenix",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1547119562002827048",
+      "name": "Animenix",
+      "language": "es",
+      "baseUrl": "https://animenix.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animenix-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animenix.png"
+    }
+   },
+   {
+    "name": "Animenosub",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.animenosub",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6722573244246256733",
+      "name": "Animenosub",
+      "language": "en",
+      "baseUrl": "https://animenosub.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.animenosub-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.animenosub.png"
+    }
+   },
+   {
+    "name": "AnimeOnline.Ninja",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animeonlineninja",
+    "versionName": "14.69",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2765997893095141044",
+      "name": "AnimeOnline.Ninja",
+      "language": "es",
+      "baseUrl": "https://ww3.animeonline.ninja"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animeonlineninja-14.69.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animeonlineninja.png"
+    }
+   },
+   {
+    "name": "AnimePlayer",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.animeplayer",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6456382572881676651",
+      "name": "AnimePlayer",
+      "language": "pt-BR",
+      "baseUrl": "https://anreyalp.vip"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.animeplayer-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.animeplayer.png"
+    }
+   },
+   {
+    "name": "AnimeQ",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.animeq",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "3666901064696818585",
+      "name": "AnimeQ",
+      "language": "pt-BR",
+      "baseUrl": "https://animeq.cloud"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.animeq-14.11.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.animeq.png"
+    }
+   },
+   {
+    "name": "Animerco",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.animerco",
+    "versionName": "14.61",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4435835034990361158",
+      "name": "Animerco",
+      "language": "ar",
+      "baseUrl": "https://zeta.animerco.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.animerco-14.61.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.animerco.png"
+    }
+   },
+   {
+    "name": "Animes Online CC",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesonlinecc",
+    "versionName": "14.9",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "7386550303236826765",
+      "name": "Animes Online CC",
+      "language": "pt-BR",
+      "baseUrl": "https://animesonlinecc.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.animesonlinecc-14.9.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesonlinecc.png"
+    }
+   },
+   {
+    "name": "AnimesDrive",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesdrive",
+    "versionName": "14.13",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6170414613821552199",
+      "name": "Animes Drive",
+      "language": "pt-BR",
+      "baseUrl": "https://animesdrive.cloud"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.animesdrive-14.13.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesdrive.png"
+    }
+   },
+   {
+    "name": "AnimesOnlineCloud",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6962698096138673113",
+      "name": "Animes Online Cloud",
+      "language": "pt-BR",
+      "baseUrl": "https://animesonline.cloud"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud.png"
+    }
+   },
+   {
+    "name": "AnimeToast",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.animetoast",
+    "versionName": "14.38",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2386616842414617638",
+      "name": "AnimeToast",
+      "language": "de",
+      "baseUrl": "https://www.animetoast.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.animetoast-14.38.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.animetoast.png"
+    }
+   },
+   {
+    "name": "Animevost",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ru.animevost",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6632887527758140506",
+      "name": "Animevost",
+      "language": "ru",
+      "baseUrl": "https://animevost.org"
+     },
+     {
+      "id": "6851436110983735038",
+      "name": "Animevost Mirror",
+      "language": "ru",
+      "baseUrl": "https://v13.vost.pw"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ru.animevost-14.11.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ru.animevost.png"
+    }
+   },
+   {
+    "name": "AnimeVostFr",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.animevostfr",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5563793683192822639",
+      "name": "AnimeVostFr",
+      "language": "fr",
+      "baseUrl": "https://animevostfr.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.animevostfr-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.animevostfr.png"
+    }
+   },
+   {
+    "name": "AnimeWorld India",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.animeworldindia",
+    "versionName": "14.25",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2012957501886720048",
+      "name": "AnimeWorld India",
+      "language": "all",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "1553651966725515829",
+      "name": "AnimeWorld India",
+      "language": "bn",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "8052146309028882026",
+      "name": "AnimeWorld India",
+      "language": "en",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "7823261278652377392",
+      "name": "AnimeWorld India",
+      "language": "hi",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "2355355781711866618",
+      "name": "AnimeWorld India",
+      "language": "ja",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "2763344039098801472",
+      "name": "AnimeWorld India",
+      "language": "ml",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "7406666490782122257",
+      "name": "AnimeWorld India",
+      "language": "mr",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "9003594241787941843",
+      "name": "AnimeWorld India",
+      "language": "ta",
+      "baseUrl": "https://anime-world.co"
+     },
+     {
+      "id": "8757775099454174589",
+      "name": "AnimeWorld India",
+      "language": "te",
+      "baseUrl": "https://anime-world.co"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.animeworldindia-14.25.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.animeworldindia.png"
+    }
+   },
+   {
+    "name": "AnimeXin",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.animexin",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4620219025406449669",
+      "name": "AnimeXin",
+      "language": "all",
+      "baseUrl": "https://animexin.dev"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.animexin-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.animexin.png"
+    }
+   },
+   {
+    "name": "AnimeYT.es",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.animeytes",
+    "versionName": "14.34",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4742118265598399159",
+      "name": "AnimeYT.es",
+      "language": "es",
+      "baseUrl": "https://animeyt.es"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.animeytes-14.34.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.animeytes.png"
+    }
+   },
+   {
+    "name": "AniPlay",
+    "packageName": "eu.kanade.tachiyomi.animeextension.it.aniplay",
+    "versionName": "14.24",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "9100732207446736332",
+      "name": "AniPlay",
+      "language": "it",
+      "baseUrl": "https://aniplay.co"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.it.aniplay-14.24.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.it.aniplay.png"
+    }
+   },
+   {
+    "name": "Anitube",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.anitube",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "9152952750171112510",
+      "name": "Anitube",
+      "language": "pt-BR",
+      "baseUrl": "https://www.anitube.vip"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.anitube-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.anitube.png"
+    }
+   },
+   {
+    "name": "Aniweek",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ko.aniweek",
+    "versionName": "14.20",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4565983297271071094",
+      "name": "Aniweek",
+      "language": "ko",
+      "baseUrl": "https://aniweek.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ko.aniweek-14.20.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ko.aniweek.png"
+    }
+   },
+   {
+    "name": "AniWorld",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.aniworld",
+    "versionName": "14.43",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8286900189409315836",
+      "name": "AniWorld",
+      "language": "de",
+      "baseUrl": "https://aniworld.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.aniworld-14.43.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.aniworld.png"
+    }
+   },
+   {
+    "name": "Anizm",
+    "packageName": "eu.kanade.tachiyomi.animeextension.tr.anizm",
+    "versionName": "14.49",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3103642053214293691",
+      "name": "Anizm",
+      "language": "tr",
+      "baseUrl": "https://anizm.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.tr.anizm-14.49.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.tr.anizm.png"
+    }
+   },
+   {
+    "name": "Arab Seed",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.arabseed",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4544379135186887077",
+      "name": "\u0639\u0631\u0628 \u0633\u064a\u062f",
+      "language": "ar",
+      "baseUrl": "https://m.asd.homes"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.arabseed-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.arabseed.png"
+    }
+   },
+   {
+    "name": "ArabAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.arabanime",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7694781769943581537",
+      "name": "ArabAnime",
+      "language": "ar",
+      "baseUrl": "https://www.arabanime.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.arabanime-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.arabanime.png"
+    }
+   },
+   {
+    "name": "asia2tv",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.asia2tv",
+    "versionName": "14.40",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2083042094654392493",
+      "name": "Asia2TV",
+      "language": "ar",
+      "baseUrl": "https://ww1.asia2tv.pw"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.asia2tv-14.40.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.asia2tv.png"
+    }
+   },
+   {
+    "name": "AsiaFlix",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.asiaflix",
+    "versionName": "14.34",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5831315710159126556",
+      "name": "AsiaFlix",
+      "language": "en",
+      "baseUrl": "https://asiaflix.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.asiaflix-14.34.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.asiaflix.png"
+    }
+   },
+   {
+    "name": "AsiaLiveAction",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
+    "versionName": "14.55",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5750872840863097496",
+      "name": "AsiaLiveAction",
+      "language": "es",
+      "baseUrl": "https://asialiveaction.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.asialiveaction-14.55.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.asialiveaction.png"
+    }
+   },
+   {
+    "name": "AsyaAnimeleri",
+    "packageName": "eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri",
+    "versionName": "14.28",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2012826325126448867",
+      "name": "AsyaAnimeleri",
+      "language": "tr",
+      "baseUrl": "https://asyaanimeleri.top"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri-14.28.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri.png"
+    }
+   },
+   {
+    "name": "az-animex",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.azanimex",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7735188894368809510",
+      "name": "az-animex",
+      "language": "es",
+      "baseUrl": "https://www.az-animex.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.azanimex-14.4.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.azanimex.png"
+    }
+   },
+   {
+    "name": "BeatZ Anime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.beatzanime",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "27781270364033644",
+      "name": "BeatZ Anime",
+      "language": "es",
+      "baseUrl": "https://www.beatz-anime.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.beatzanime-14.4.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.beatzanime.png"
+    }
+   },
+   {
+    "name": "BetterAnimeIo",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.betteranimeio",
+    "versionName": "14.5",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2407610655424858426",
+      "name": "BetterAnimeIo",
+      "language": "pt-BR",
+      "baseUrl": "https://betteranime.io"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.betteranimeio-14.5.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.betteranimeio.png"
+    }
+   },
+   {
+    "name": "BLZone",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.blzone",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1437838328434413410",
+      "name": "BLZone",
+      "language": "en",
+      "baseUrl": "https://blzone.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.blzone-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.blzone.png"
+    }
+   },
+   {
+    "name": "ChineseAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
+    "versionName": "14.37",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8639880285552928628",
+      "name": "ChineseAnime",
+      "language": "all",
+      "baseUrl": "https://www.chineseanime.in"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.chineseanime-14.37.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.chineseanime.png"
+    }
+   },
+   {
+    "name": "Cimaleek",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.cimaleek",
+    "versionName": "14.13",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "9014633682469494124",
+      "name": "\u0633\u064a\u0645\u0627 \u0644\u064a\u0643",
+      "language": "ar",
+      "baseUrl": "https://m.cimaleek.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.cimaleek-14.13.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.cimaleek.png"
+    }
+   },
+   {
+    "name": "Cine24h",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.cine24h",
+    "versionName": "14.28",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "431438597808105152",
+      "name": "Cine24h",
+      "language": "es",
+      "baseUrl": "https://cine24h.online"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.cine24h-14.28.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.cine24h.png"
+    }
+   },
+   {
+    "name": "CineCalidad",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.cinecalidad",
+    "versionName": "14.40",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "661928073480792687",
+      "name": "CineCalidad",
+      "language": "es",
+      "baseUrl": "https://www.cinecalidad.ec"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.cinecalidad-14.40.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.cinecalidad.png"
+    }
+   },
+   {
+    "name": "Cineplus123",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.cineplus123",
+    "versionName": "14.25",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2117238897122405265",
+      "name": "Cineplus123",
+      "language": "es",
+      "baseUrl": "https://cineplus123.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.cineplus123-14.25.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.cineplus123.png"
+    }
+   },
+   {
+    "name": "Cuevana",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.cuevana",
+    "versionName": "14.70",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1487248605713977697",
+      "name": "Cuevana3Eu",
+      "language": "es",
+      "baseUrl": "https://wv3.cuevana3.eu"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.cuevana-14.70.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.cuevana.png"
+    }
+   },
+   {
+    "name": "Cuevana3Ch",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.cuevanach",
+    "versionName": "14.69",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8064568253800947423",
+      "name": "Cuevana3Ch",
+      "language": "es",
+      "baseUrl": "https://ww1.cuevana3.ch"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.cuevanach-14.69.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.cuevanach.png"
+    }
+   },
+   {
+    "name": "Cycity",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.cycity",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4928029692398241219",
+      "name": "\u6b21\u5143\u57ce\u52a8\u6f2b",
+      "language": "zh",
+      "baseUrl": "https://www.cycani.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.cycity-14.4.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.cycity.png"
+    }
+   },
+   {
+    "name": "DattebayoBR",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.dattebayobr",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "429519413057267556",
+      "name": "Dattebayo BR",
+      "language": "pt-BR",
+      "baseUrl": "https://www.dattebayo-br.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.dattebayobr-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.dattebayobr.png"
+    }
+   },
+   {
+    "name": "Debrid Index",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.debridindex",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "824133852049869443",
+      "name": "Debrid Index",
+      "language": "all",
+      "baseUrl": "https://torrentio.strem.fun"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.debridindex-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.debridindex.png"
+    }
+   },
+   {
+    "name": "desu-online",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pl.desuonline",
+    "versionName": "14.23",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5996410160070658951",
+      "name": "desu-online",
+      "language": "pl",
+      "baseUrl": "https://desu-online.pl"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pl.desuonline-14.23.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pl.desuonline.png"
+    }
+   },
+   {
+    "name": "DeTodoPeliculas",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.detodopeliculas",
+    "versionName": "14.25",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4976463260586484820",
+      "name": "DeTodo Peliculas",
+      "language": "es",
+      "baseUrl": "https://detodopeliculas.nu"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.detodopeliculas-14.25.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.detodopeliculas.png"
+    }
+   },
+   {
+    "name": "Donghua no Sekai",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.donghuanosekai",
+    "versionName": "14.5",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1190488322033769414",
+      "name": "Donghua no Sekai",
+      "language": "pt-BR",
+      "baseUrl": "https://donghuanosekai.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.donghuanosekai-14.5.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.donghuanosekai.png"
+    }
+   },
+   {
+    "name": "DonghuaStream",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.donghuastream",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5750955808412743706",
+      "name": "DonghuaStream",
+      "language": "en",
+      "baseUrl": "https://donghuastream.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.donghuastream-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.donghuastream.png"
+    }
+   },
+   {
+    "name": "Doramasflix",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
+    "versionName": "14.56",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1955566742338181506",
+      "name": "Doramasflix",
+      "language": "es",
+      "baseUrl": "https://doramasflix.in"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.doramasflix-14.56.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflix.png"
+    }
+   },
+   {
+    "name": "Doramasyt",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasyt",
+    "versionName": "14.43",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "885919523581666049",
+      "name": "Doramasyt",
+      "language": "es",
+      "baseUrl": "https://www.doramasyt.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.doramasyt-14.43.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasyt.png"
+    }
+   },
+   {
+    "name": "Doramogo",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.doramogo",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "913841527115486600",
+      "name": "Doramogo",
+      "language": "pt-BR",
+      "baseUrl": "https://doramogo.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.doramogo-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.doramogo.png"
+    }
+   },
+   {
+    "name": "Egy Dead",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.egydead",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8402300441936118056",
+      "name": "Egy Dead",
+      "language": "ar",
+      "baseUrl": "https://egydead.space"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.egydead-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.egydead.png"
+    }
+   },
+   {
+    "name": "EmpireStreaming",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.empirestreaming",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1449801594109278557",
+      "name": "EmpireStreaming",
+      "language": "fr",
+      "baseUrl": "https://empire-stream.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.empirestreaming-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.empirestreaming.png"
+    }
+   },
+   {
+    "name": "EnNovelas (Dead)",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.ennovelas",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6683521813386506618",
+      "name": "EnNovelas",
+      "language": "es",
+      "baseUrl": "https://l.ennovelas-tv.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.ennovelas-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.ennovelas.png"
+    }
+   },
+   {
+    "name": "EstrenosDoramas",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.estrenosdoramas",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "9219401167730918156",
+      "name": "EstrenosDoramas",
+      "language": "es",
+      "baseUrl": "https://estrenosdoramas.es"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.estrenosdoramas-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.estrenosdoramas.png"
+    }
+   },
+   {
+    "name": "FanPelis",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.fanpelis",
+    "versionName": "14.27",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1270541458457028378",
+      "name": "FanPelis",
+      "language": "es",
+      "baseUrl": "https://fanpelis.la"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.fanpelis-14.27.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.fanpelis.png"
+    }
+   },
+   {
+    "name": "FASELHD",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.faselhd",
+    "versionName": "14.32",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1378291029586884571",
+      "name": "\u0641\u0627\u0635\u0644 \u0627\u0639\u0644\u0627\u0646\u064a",
+      "language": "ar",
+      "baseUrl": "https://www.faselhds.biz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.faselhd-14.32.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.faselhd.png"
+    }
+   },
+   {
+    "name": "FilmPalast",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.filmpalast",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3592180368623395225",
+      "name": "FilmPalast",
+      "language": "de",
+      "baseUrl": "https://filmpalast.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.filmpalast-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.filmpalast.png"
+    }
+   },
+   {
+    "name": "FlixLatam",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.flixlatam",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2400169316701597839",
+      "name": "FlixLatam",
+      "language": "es",
+      "baseUrl": "https://flixlatam.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.flixlatam-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.flixlatam.png"
+    }
+   },
+   {
+    "name": "French Anime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.frenchanime",
+    "versionName": "14.36",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8142032927870763721",
+      "name": "French Anime",
+      "language": "fr",
+      "baseUrl": "https://french-anime.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.frenchanime-14.36.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.frenchanime.png"
+    }
+   },
+   {
+    "name": "Fun Anime TV",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.funanimetv",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7920607630206318931",
+      "name": "Fun Anime TV",
+      "language": "pt-BR",
+      "baseUrl": "https://betterclass.click"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.funanimetv-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.funanimetv.png"
+    }
+   },
+   {
+    "name": "Gnula",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.gnula",
+    "versionName": "14.54",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6896649241746590059",
+      "name": "Gnula",
+      "language": "es",
+      "baseUrl": "https://gnula.life"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.gnula-14.54.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.gnula.png"
+    }
+   },
+   {
+    "name": "Google Drive",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
+    "versionName": "14.19",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4222017068256633289",
+      "name": "Google Drive",
+      "language": "all",
+      "baseUrl": "https://drive.google.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.googledrive-14.19.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
+    }
+   },
+   {
+    "name": "GoogleDriveIndex",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.googledriveindex",
+    "versionName": "14.8",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7558489246571085102",
+      "name": "GoogleDriveIndex",
+      "language": "all",
+      "baseUrl": ""
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.googledriveindex-14.8.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.googledriveindex.png"
+    }
+   },
+   {
+    "name": "Goyabu",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.goyabu",
+    "versionName": "14.9",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "191823841242368911",
+      "name": "Goyabu",
+      "language": "pt-BR",
+      "baseUrl": "https://goyabu.io"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.goyabu-14.9.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.goyabu.png"
+    }
+   },
+   {
+    "name": "Hackstore",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.hackstore",
+    "versionName": "14.45",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1202443264869837465",
+      "name": "Hackstore",
+      "language": "es",
+      "baseUrl": "https://www.hackstore.fo"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.hackstore-14.45.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.hackstore.png"
+    }
+   },
+   {
+    "name": "Hanime1.me",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.hanime1",
+    "versionName": "14.8",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "2853734405579058222",
+      "name": "Hanime1.me",
+      "language": "zh",
+      "baseUrl": "https://hanime1.me"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.hanime1-14.8.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.hanime1.png"
+    }
+   },
+   {
+    "name": "HDS",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.hds",
+    "versionName": "14.23",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3206613581297348563",
+      "name": "HDS",
+      "language": "fr",
+      "baseUrl": "https://on1.hds.quest"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.hds-14.23.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.hds.png"
+    }
+   },
+   {
+    "name": "Hentai Saturn",
+    "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaisaturn",
+    "versionName": "14.6",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "5832452298268268088",
+      "name": "HentaiSaturn",
+      "language": "it",
+      "baseUrl": "https://www.hentaisaturn.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.it.hentaisaturn-14.6.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.it.hentaisaturn.png"
+    }
+   },
+   {
+    "name": "Hentai Torrent (Torrent)",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.hentaitorrent",
+    "versionName": "14.6",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "5093529078954574163",
+      "name": "Hentai Torrent (Torrent)",
+      "language": "all",
+      "baseUrl": "https://www.hentaitorrents.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.hentaitorrent-14.6.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.hentaitorrent.png"
+    }
+   },
+   {
+    "name": "Hentaijk",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaijk",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "4616479108300191837",
+      "name": "Hentaijk",
+      "language": "es",
+      "baseUrl": "https://hentaijk.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.hentaijk-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaijk.png"
+    }
+   },
+   {
+    "name": "Hentaila",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaila",
+    "versionName": "14.50",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6447194598203666818",
+      "name": "Hentaila",
+      "language": "es",
+      "baseUrl": "https://hentaila.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.hentaila-14.50.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png"
+    }
+   },
+   {
+    "name": "HentaiTk",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaitk",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "7726637677864789742",
+      "name": "HentaiTk",
+      "language": "es",
+      "baseUrl": "https://hentaitk.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.hentaitk-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaitk.png"
+    }
+   },
+   {
+    "name": "HomeCine",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.homecine",
+    "versionName": "14.23",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4683784015054845419",
+      "name": "HomeCine",
+      "language": "es",
+      "baseUrl": "https://homecine.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.homecine-14.23.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.homecine.png"
+    }
+   },
+   {
+    "name": "iyf",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.iyf",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3164438094592800620",
+      "name": "\u7231\u58f9\u5e06",
+      "language": "zh",
+      "baseUrl": "https://www.iyf.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.iyf-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.iyf.png"
+    }
+   },
+   {
+    "name": "Jable",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.jable",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "4927468808524123411",
+      "name": "Jable",
+      "language": "zh",
+      "baseUrl": "https://jable.tv"
+     },
+     {
+      "id": "889668913079212135",
+      "name": "Jable",
+      "language": "en",
+      "baseUrl": "https://jable.tv"
+     },
+     {
+      "id": "7335707215680841826",
+      "name": "Jable",
+      "language": "ja",
+      "baseUrl": "https://jable.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.jable-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.jable.png"
+    }
+   },
+   {
+    "name": "Jav Guru",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.javguru",
+    "versionName": "14.48",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "8546813608934181796",
+      "name": "Jav Guru",
+      "language": "all",
+      "baseUrl": "https://jav.guru"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.javguru-14.48.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.javguru.png"
+    }
+   },
+   {
+    "name": "JavGG",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
+    "versionName": "14.23",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "3378993382379910095",
+      "name": "JavGG",
+      "language": "all",
+      "baseUrl": "https://javgg.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.javgg-14.23.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png"
+    }
+   },
+   {
+    "name": "JetAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.jetanime",
+    "versionName": "14.25",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8914615515692839881",
+      "name": "JetAnime",
+      "language": "fr",
+      "baseUrl": "https://ssl.jetanimes.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.jetanime-14.25.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.jetanime.png"
+    }
+   },
+   {
+    "name": "Jkanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.jkanime",
+    "versionName": "14.55",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6007374093317538838",
+      "name": "Jkanime",
+      "language": "es",
+      "baseUrl": "https://jkanime.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.jkanime-14.55.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.jkanime.png"
+    }
+   },
+   {
+    "name": "Jkhentai",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.jkhentai",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "5893372327521334179",
+      "name": "Jkhentai",
+      "language": "es",
+      "baseUrl": "https://www.jkhentai.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.jkhentai-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.jkhentai.png"
+    }
+   },
+   {
+    "name": "Katanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.katanime",
+    "versionName": "14.27",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2564532783405004779",
+      "name": "Katanime",
+      "language": "es",
+      "baseUrl": "https://katanime.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.katanime-14.27.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.katanime.png"
+    }
+   },
+   {
+    "name": "Kayoanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.kayoanime",
+    "versionName": "14.14",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "203922289858257167",
+      "name": "Kayoanime",
+      "language": "en",
+      "baseUrl": "https://kayoanime.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.kayoanime-14.14.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.kayoanime.png"
+    }
+   },
+   {
+    "name": "KickAssAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.kickassanime",
+    "versionName": "14.64",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2081771513481539599",
+      "name": "KickAssAnime",
+      "language": "en",
+      "baseUrl": "https://kaa.lt"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.kickassanime-14.64.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.kickassanime.png"
+    }
+   },
+   {
+    "name": "KimoiTV",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.kimoitv",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6358473316829302267",
+      "name": "KimoiTV",
+      "language": "en",
+      "baseUrl": "https://kimoitv.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.kimoitv-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.kimoitv.png"
+    }
+   },
+   {
+    "name": "Kinoking",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.kinoking",
+    "versionName": "14.38",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "996816978236636598",
+      "name": "Kinoking",
+      "language": "de",
+      "baseUrl": "https://kinoking.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.kinoking-14.38.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.kinoking.png"
+    }
+   },
+   {
+    "name": "Kool",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.kool",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5602415922350710914",
+      "name": "Kool",
+      "language": "de",
+      "baseUrl": "https://www.kool.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.kool-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.kool.png"
+    }
+   },
+   {
+    "name": "Kuramanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
+    "versionName": "14.26",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4677878836897500878",
+      "name": "Kuramanime",
+      "language": "id",
+      "baseUrl": "https://v8.kuramanime.tel"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.kuramanime-14.26.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.kuramanime.png"
+    }
+   },
+   {
+    "name": "Kuronime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.kuronime",
+    "versionName": "14.14",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2083695115646974607",
+      "name": "Kuronime",
+      "language": "id",
+      "baseUrl": "https://tv1.kuronime.vip"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.kuronime-14.14.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.kuronime.png"
+    }
+   },
+   {
+    "name": "LACartoons",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.lacartoons",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4124511684994754369",
+      "name": "LACartoons",
+      "language": "es",
+      "baseUrl": "https://www.lacartoons.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.lacartoons-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.lacartoons.png"
+    }
+   },
+   {
+    "name": "LaMovie",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.lamovie",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5419283741928374105",
+      "name": "LaMovie",
+      "language": "es",
+      "baseUrl": "https://la.movie"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.lamovie-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.lamovie.png"
+    }
+   },
+   {
+    "name": "Latanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.latanime",
+    "versionName": "14.46",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7257892387451890645",
+      "name": "Latanime",
+      "language": "es",
+      "baseUrl": "https://latanime.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.latanime-14.46.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.latanime.png"
+    }
+   },
+   {
+    "name": "LegionAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.legionanime",
+    "versionName": "14.53",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "508651506167756898",
+      "name": "LegionAnime",
+      "language": "es",
+      "baseUrl": "https://legionanime.club/api"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.legionanime-14.53.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.legionanime.png"
+    }
+   },
+   {
+    "name": "LMAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.lmanime",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7296222662412524790",
+      "name": "LMAnime",
+      "language": "all",
+      "baseUrl": "https://lmanime.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.lmanime-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.lmanime.png"
+    }
+   },
+   {
+    "name": "LocoPelis",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.locopelis",
+    "versionName": "14.42",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7685749277599065785",
+      "name": "LocoPelis",
+      "language": "es",
+      "baseUrl": "https://www.locopelis.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.locopelis-14.42.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.locopelis.png"
+    }
+   },
+   {
+    "name": "LuciferDonghua",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.luciferdonghua",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1480485712825107891",
+      "name": "LuciferDonghua",
+      "language": "en",
+      "baseUrl": "https://luciferdonghua.in"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.luciferdonghua-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.luciferdonghua.png"
+    }
+   },
+   {
+    "name": "MetroSeries",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.metroseries",
+    "versionName": "14.36",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "302544302370133084",
+      "name": "MetroSeries",
+      "language": "es",
+      "baseUrl": "https://www3.seriesmetro.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.metroseries-14.36.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.metroseries.png"
+    }
+   },
+   {
+    "name": "Meus Animes",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.meusanimes",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "8394381853778573358",
+      "name": "Meus Animes",
+      "language": "pt-BR",
+      "baseUrl": "https://meusanimes.blog"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.meusanimes-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.meusanimes.png"
+    }
+   },
+   {
+    "name": "MhdFlix",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.mhdflix",
+    "versionName": "14.27",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4812325950703384298",
+      "name": "MhdFlix",
+      "language": "es",
+      "baseUrl": "https://ww1.mhdflix.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.mhdflix-14.27.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.mhdflix.png"
+    }
+   },
+   {
+    "name": "MiniOppai",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.minioppai",
+    "versionName": "14.20",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "3422641844834047610",
+      "name": "MiniOppai",
+      "language": "id",
+      "baseUrl": "https://minioppai.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.minioppai-14.20.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.minioppai.png"
+    }
+   },
+   {
+    "name": "MissAV",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.missav",
+    "versionName": "14.34",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "168969881246615628",
+      "name": "MissAV",
+      "language": "all",
+      "baseUrl": "https://missav.live"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.missav-14.34.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.missav.png"
+    }
+   },
+   {
+    "name": "Moflix-Stream",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6760309784631443658",
+      "name": "Moflix-Stream",
+      "language": "de",
+      "baseUrl": "https://moflix-stream.xyz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.moflixstream-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.moflixstream.png"
+    }
+   },
+   {
+    "name": "MonosChinos",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.monoschinos",
+    "versionName": "14.59",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6957694006954649296",
+      "name": "MonosChinos",
+      "language": "es",
+      "baseUrl": "https://monoschinos.st"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.monoschinos-14.59.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.monoschinos.png"
+    }
+   },
+   {
+    "name": "Movie4k",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.movie4k",
+    "versionName": "14.21",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4846722280190238047",
+      "name": "Movie4k",
+      "language": "de",
+      "baseUrl": "https://movie4k.stream"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.movie4k-14.21.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.movie4k.png"
+    }
+   },
+   {
+    "name": "Muito Hentai",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.muitohentai",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1062606379654091909",
+      "name": "Muito Hentai",
+      "language": "pt-BR",
+      "baseUrl": "https://www.muitohentai.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.muitohentai-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.muitohentai.png"
+    }
+   },
+   {
+    "name": "MundoDonghua",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.mundodonghua",
+    "versionName": "14.49",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4356029013369426954",
+      "name": "MundoDonghua",
+      "language": "es",
+      "baseUrl": "https://www.mundodonghua.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.mundodonghua-14.49.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.mundodonghua.png"
+    }
+   },
+   {
+    "name": "My Running Man",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.myrunningman",
+    "versionName": "14.13",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6399273548157311628",
+      "name": "My Running Man",
+      "language": "en",
+      "baseUrl": "https://www.myrunningman.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.myrunningman-14.13.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.myrunningman.png"
+    }
+   },
+   {
+    "name": "MyKdrama",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.mykdrama",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7657190496536415953",
+      "name": "MyKdrama",
+      "language": "fr",
+      "baseUrl": "https://mykdrama.co"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.mykdrama-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.mykdrama.png"
+    }
+   },
+   {
+    "name": "MyReadingManga",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.myreadingmanga",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "4864082317433034574",
+      "name": "MyReadingManga",
+      "language": "ar",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8842237058298566885",
+      "name": "MyReadingManga",
+      "language": "id",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "2574695051338042046",
+      "name": "MyReadingManga",
+      "language": "bg",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8791956266162443131",
+      "name": "MyReadingManga",
+      "language": "zh-hk",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8339625080404115366",
+      "name": "MyReadingManga",
+      "language": "zh",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "5845608986362292519",
+      "name": "MyReadingManga",
+      "language": "zh-tw",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "7131955720858058783",
+      "name": "MyReadingManga",
+      "language": "cs",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "5371514224509665564",
+      "name": "MyReadingManga",
+      "language": "da",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "6318378620301107421",
+      "name": "MyReadingManga",
+      "language": "en",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "3226915867864141356",
+      "name": "MyReadingManga",
+      "language": "fil",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "849421505944509897",
+      "name": "MyReadingManga",
+      "language": "fi",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "4376917703158179535",
+      "name": "MyReadingManga",
+      "language": "nl",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "437664019446265570",
+      "name": "MyReadingManga",
+      "language": "fr",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "2084769296792806394",
+      "name": "MyReadingManga",
+      "language": "de",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8822988174773173078",
+      "name": "MyReadingManga",
+      "language": "el",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "5231220639630323919",
+      "name": "MyReadingManga",
+      "language": "he",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8926928666838596626",
+      "name": "MyReadingManga",
+      "language": "hi",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8708782130191102760",
+      "name": "MyReadingManga",
+      "language": "hu",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "3371822795753272045",
+      "name": "MyReadingManga",
+      "language": "it",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "7616097631685192755",
+      "name": "MyReadingManga",
+      "language": "ja",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8341594492961776810",
+      "name": "MyReadingManga",
+      "language": "ko",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "1723826339924620549",
+      "name": "MyReadingManga",
+      "language": "ms",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "8445980320294828568",
+      "name": "MyReadingManga",
+      "language": "no",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "2019706989618234044",
+      "name": "MyReadingManga",
+      "language": "pl",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "7097816699537539700",
+      "name": "MyReadingManga",
+      "language": "pt-BR",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "1896532101387970682",
+      "name": "MyReadingManga",
+      "language": "ro",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "4213491422253699699",
+      "name": "MyReadingManga",
+      "language": "ru",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "3547244847403070407",
+      "name": "MyReadingManga",
+      "language": "es",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "4833177807047559630",
+      "name": "MyReadingManga",
+      "language": "sv",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "1912103614802930406",
+      "name": "MyReadingManga",
+      "language": "th",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "164535712016830416",
+      "name": "MyReadingManga",
+      "language": "tr",
+      "baseUrl": "https://myreadingmanga.info"
+     },
+     {
+      "id": "4129272632455883902",
+      "name": "MyReadingManga",
+      "language": "vi",
+      "baseUrl": "https://myreadingmanga.info"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.myreadingmanga-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.myreadingmanga.png"
+    }
+   },
+   {
+    "name": "NeoNime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.neonime",
+    "versionName": "14.28",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6698339357657312694",
+      "name": "NeoNime",
+      "language": "id",
+      "baseUrl": "https://neonime.ink"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.neonime-14.28.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.neonime.png"
+    }
+   },
+   {
+    "name": "Newgrounds",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.newgrounds",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1105406593306973475",
+      "name": "Newgrounds",
+      "language": "all",
+      "baseUrl": "https://www.newgrounds.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.newgrounds-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.newgrounds.png"
+    }
+   },
+   {
+    "name": "NimeGami",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.nimegami",
+    "versionName": "14.8",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3947801646056600641",
+      "name": "NimeGami",
+      "language": "id",
+      "baseUrl": "https://nimegami.id"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.nimegami-14.8.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.nimegami.png"
+    }
+   },
+   {
+    "name": "Nivod",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.nivod",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1182396933972053592",
+      "name": "\u6ce5\u89c6\u9891",
+      "language": "zh",
+      "baseUrl": "https://www.nivod.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.nivod-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.nivod.png"
+    }
+   },
+   {
+    "name": "Nyaa (Torrent)",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.nyaatorrent",
+    "versionName": "14.7",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "5310001068353260432",
+      "name": "Nyaa (Torrent)",
+      "language": "all",
+      "baseUrl": "https://nyaa.si"
+     },
+     {
+      "id": "9136480360798112194",
+      "name": "Nyaa Sukebein (Torrent)",
+      "language": "all",
+      "baseUrl": "https://sukebei.nyaa.si"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.nyaatorrent-14.7.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.nyaatorrent.png"
+    }
+   },
+   {
+    "name": "OgladajAnime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pl.ogladajanime",
+    "versionName": "14.7",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1174869729090616971",
+      "name": "OgladajAnime",
+      "language": "pl",
+      "baseUrl": "https://ogladajanime.pl"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pl.ogladajanime-14.7.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pl.ogladajanime.png"
+    }
+   },
+   {
+    "name": "Okanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.okanime",
+    "versionName": "14.29",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2275740574829569178",
+      "name": "Okanime",
+      "language": "ar",
+      "baseUrl": "https://www.okanime.xyz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.okanime-14.29.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.okanime.png"
+    }
+   },
+   {
+    "name": "OtakuDesu",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.otakudesu",
+    "versionName": "14.45",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "3428487071093013526",
+      "name": "OtakuDesu",
+      "language": "id",
+      "baseUrl": "https://otakudesu.blog"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.otakudesu-14.45.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.otakudesu.png"
+    }
+   },
+   {
+    "name": "OtakuFR",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.otakufr",
+    "versionName": "14.45",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1844040902149745273",
+      "name": "OtakuFR",
+      "language": "fr",
+      "baseUrl": "https://otakufr.cc"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.otakufr-14.45.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.otakufr.png"
+    }
+   },
+   {
+    "name": "Pandrama",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.pandrama",
+    "versionName": "14.13",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8290662435507939982",
+      "name": "Pandrama",
+      "language": "es",
+      "baseUrl": "https://pandrama.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.pandrama-14.13.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.pandrama.png"
+    }
+   },
+   {
+    "name": "PelisForte",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisforte",
+    "versionName": "14.55",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4419048029031752703",
+      "name": "PelisForte",
+      "language": "es",
+      "baseUrl": "https://www2.pelisforte.se"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.pelisforte-14.55.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisforte.png"
+    }
+   },
+   {
+    "name": "PelisPlusHD",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
+    "versionName": "14.97",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1400819034564144238",
+      "name": "PelisPlusHD",
+      "language": "es",
+      "baseUrl": "https://pelisplushd.bz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.pelisplushd-14.97.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplushd.png"
+    }
+   },
+   {
+    "name": "PelisPlusPh",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
+    "versionName": "14.97",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4917265654298497443",
+      "name": "PelisPlusPh",
+      "language": "es",
+      "baseUrl": "https://www.pelisplushd.la"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.pelisplusph-14.97.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplusph.png"
+    }
+   },
+   {
+    "name": "PelisPlusTo",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplusto",
+    "versionName": "14.97",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1705636111422561130",
+      "name": "PelisPlusTo",
+      "language": "es",
+      "baseUrl": "https://tioplus.app"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.pelisplusto-14.97.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplusto.png"
+    }
+   },
+   {
+    "name": "Pi Fansubs",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.pifansubs",
+    "versionName": "14.36",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "2457282111412357647",
+      "name": "Pi Fansubs",
+      "language": "pt-BR",
+      "baseUrl": "https://pifansubs.club"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.pifansubs-14.36.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.pifansubs.png"
+    }
+   },
+   {
+    "name": "PinoyMoviePedia",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "8569022244537791293",
+      "name": "PinoyMoviePedia",
+      "language": "en",
+      "baseUrl": "https://pinoymoviepedia.ru"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia-14.11.jar",
+     "iconUrl": ""
+    }
+   },
+   {
+    "name": "PTorrent (Torrent)",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.ptorrent",
+    "versionName": "14.6",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "2514899426758091629",
+      "name": "PTorrent (Torrent)",
+      "language": "all",
+      "baseUrl": "https://www.ptorrents.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.ptorrent-14.6.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.ptorrent.png"
+    }
+   },
+   {
+    "name": "RouVideo",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
+    "versionName": "14.16",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "7323052797979930552",
+      "name": "\u8089\u8996\u983b",
+      "language": "all",
+      "baseUrl": "https://rou.video/home"
+     },
+     {
+      "id": "6055459097979921364",
+      "name": "\u8089\u8996\u983b",
+      "language": "zh",
+      "baseUrl": "https://rou.video/home"
+     },
+     {
+      "id": "1757861758959207324",
+      "name": "\u8089\u8996\u983b",
+      "language": "en",
+      "baseUrl": "https://rou.video/home"
+     },
+     {
+      "id": "8210438569455151012",
+      "name": "\u8089\u8996\u983b",
+      "language": "vi",
+      "baseUrl": "https://rou.video/home"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.rouvideo-14.16.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.rouvideo.png"
+    }
+   },
+   {
+    "name": "Samato's Den: Videos",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.samatodenvideos",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "9061916959875958361",
+      "name": "Samato's Den: Videos",
+      "language": "es",
+      "baseUrl": "https://samatoden.blogspot.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.samatodenvideos-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.samatodenvideos.png"
+    }
+   },
+   {
+    "name": "Samehadaku",
+    "packageName": "eu.kanade.tachiyomi.animeextension.id.samehadaku",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7446063017613536202",
+      "name": "Samehadaku",
+      "language": "id",
+      "baseUrl": "https://v2.samehadaku.how"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.id.samehadaku-14.11.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.id.samehadaku.png"
+    }
+   },
+   {
+    "name": "Serienstream",
+    "packageName": "eu.kanade.tachiyomi.animeextension.de.serienstream",
+    "versionName": "14.36",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5798377917298605009",
+      "name": "Serienstream",
+      "language": "de",
+      "baseUrl": "https://serienstream.to"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.de.serienstream-14.36.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.de.serienstream.png"
+    }
+   },
+   {
+    "name": "SeriesKao",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.serieskao",
+    "versionName": "14.27",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1179552672777572300",
+      "name": "SeriesKao",
+      "language": "es",
+      "baseUrl": "https://serieskao.top"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.serieskao-14.27.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.serieskao.png"
+    }
+   },
+   {
+    "name": "SmartAnimes",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.smartanimes",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "7160915998368939090",
+      "name": "SmartAnimes",
+      "language": "pt-BR",
+      "baseUrl": "https://smartanimes.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.smartanimes-14.11.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.smartanimes.png"
+    }
+   },
+   {
+    "name": "SoloLatino",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.sololatino",
+    "versionName": "14.31",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2714169179278506077",
+      "name": "SoloLatino",
+      "language": "es",
+      "baseUrl": "https://sololatino.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.sololatino-14.31.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.sololatino.png"
+    }
+   },
+   {
+    "name": "StreamingCommunity",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
+    "versionName": "14.25",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "665657603807796138",
+      "name": "StreamingUnity (Movie)",
+      "language": "en",
+      "baseUrl": "https://streamingunity.fun"
+     },
+     {
+      "id": "502708102217708509",
+      "name": "StreamingUnity (Movie)",
+      "language": "it",
+      "baseUrl": "https://streamingunity.fun"
+     },
+     {
+      "id": "349088835984594821",
+      "name": "StreamingUnity (Tv)",
+      "language": "en",
+      "baseUrl": "https://streamingunity.fun"
+     },
+     {
+      "id": "7246470104959245892",
+      "name": "StreamingUnity (Tv)",
+      "language": "it",
+      "baseUrl": "https://streamingunity.fun"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.streamingcommunity-14.25.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.streamingcommunity.png"
+    }
+   },
+   {
+    "name": "Subsplease",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.subsplease",
+    "versionName": "14.9",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8766955949256845198",
+      "name": "Subsplease",
+      "language": "all",
+      "baseUrl": "https://subsplease.org"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.subsplease-14.9.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.subsplease.png"
+    }
+   },
+   {
+    "name": "SupJav",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.supjav",
+    "versionName": "14.32",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "4473019365642465410",
+      "name": "SupJav",
+      "language": "en",
+      "baseUrl": "https://supjav.com"
+     },
+     {
+      "id": "3152122063691493374",
+      "name": "SupJav",
+      "language": "ja",
+      "baseUrl": "https://supjav.com"
+     },
+     {
+      "id": "2689098384082963484",
+      "name": "SupJav",
+      "language": "zh",
+      "baseUrl": "https://supjav.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.supjav-14.32.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.supjav.png"
+    }
+   },
+   {
+    "name": "SushiAnimes",
+    "packageName": "eu.kanade.tachiyomi.animeextension.pt.sushianimes",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "3082275639294081311",
+      "name": "Sushi Animes",
+      "language": "pt-BR",
+      "baseUrl": "https://sushianimes.com.br"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.pt.sushianimes-14.4.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.pt.sushianimes.png"
+    }
+   },
+   {
+    "name": "TioanimeH",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.tioanimeh",
+    "versionName": "14.40",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "3109175441268108091",
+      "name": "TioAnime",
+      "language": "es",
+      "baseUrl": "https://tioanime.com"
+     },
+     {
+      "id": "754333127542778562",
+      "name": "TioHentai",
+      "language": "es",
+      "baseUrl": "https://tiohentai.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.tioanimeh-14.40.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.tioanimeh.png"
+    }
+   },
+   {
+    "name": "Tiodonghua.com",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.tiodonghua",
+    "versionName": "14.28",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6830054141432094072",
+      "name": "Tiodonghua.com",
+      "language": "es",
+      "baseUrl": "https://anime.tiodonghua.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.tiodonghua-14.28.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.tiodonghua.png"
+    }
+   },
+   {
+    "name": "Toonitalia",
+    "packageName": "eu.kanade.tachiyomi.animeextension.it.toonitalia",
+    "versionName": "14.39",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8903679906651673401",
+      "name": "Toonitalia",
+      "language": "it",
+      "baseUrl": "https://toonitalia.green"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.it.toonitalia-14.39.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.it.toonitalia.png"
+    }
+   },
+   {
+    "name": "Torbox",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.torbox",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8698648801670924388",
+      "name": "Torbox",
+      "language": "all",
+      "baseUrl": "https://api.torbox.app"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.torbox-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.torbox.png"
+    }
+   },
+   {
+    "name": "TR Anime Izle",
+    "packageName": "eu.kanade.tachiyomi.animeextension.tr.tranimeizle",
+    "versionName": "14.41",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2607995207802293539",
+      "name": "TR Anime Izle",
+      "language": "tr",
+      "baseUrl": "https://www.tranimeizle.io"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.tr.tranimeizle-14.41.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.tr.tranimeizle.png"
+    }
+   },
+   {
+    "name": "TRAnimeCI",
+    "packageName": "eu.kanade.tachiyomi.animeextension.tr.tranimeci",
+    "versionName": "14.11",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5869353240534047560",
+      "name": "TRAnimeCI",
+      "language": "tr",
+      "baseUrl": "https://tranimaci.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.tr.tranimeci-14.11.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.tr.tranimeci.png"
+    }
+   },
+   {
+    "name": "Tuktuk Cinema",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.tuktukcinema",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7363299109912773155",
+      "name": "\u062a\u0648\u0643 \u062a\u0648\u0643 \u0633\u064a\u0646\u0645\u0627",
+      "language": "ar",
+      "baseUrl": "https://tuktukhd.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema.png"
+    }
+   },
+   {
+    "name": "UAKino",
+    "packageName": "eu.kanade.tachiyomi.animeextension.uk.uakino",
+    "versionName": "14.7",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2256494309842770890",
+      "name": "UAKino",
+      "language": "uk",
+      "baseUrl": "https://uakino.best"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.uk.uakino-14.7.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.uk.uakino.png"
+    }
+   },
+   {
+    "name": "UFDub",
+    "packageName": "eu.kanade.tachiyomi.animeextension.uk.ufdub",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4077428168272340843",
+      "name": "UFDub",
+      "language": "uk",
+      "baseUrl": "https://ufdub.com/anime"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.uk.ufdub-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.uk.ufdub.png"
+    }
+   },
+   {
+    "name": "VeoHentai",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.veohentai",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1192827176989085393",
+      "name": "VeoHentai",
+      "language": "es",
+      "baseUrl": "https://veohentai.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.veohentai-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.veohentai.png"
+    }
+   },
+   {
+    "name": "VerAni.me",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.veranime",
+    "versionName": "14.8",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2476297921251317481",
+      "name": "VerAni.me",
+      "language": "es",
+      "baseUrl": "https://verani.me"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.veranime-14.8.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.veranime.png"
+    }
+   },
+   {
+    "name": "VerAnimes",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.veranimes",
+    "versionName": "14.27",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "6262145028910416459",
+      "name": "VerAnimes",
+      "language": "es",
+      "baseUrl": "https://wwv.veranimes.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.veranimes-14.27.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.veranimes.png"
+    }
+   },
+   {
+    "name": "VerPelisTop",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.verpelistop",
+    "versionName": "14.16",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8167780943978050375",
+      "name": "VerPelisTop",
+      "language": "es",
+      "baseUrl": "https://www1.verpelis.top"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.verpelistop-14.16.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.verpelistop.png"
+    }
+   },
+   {
+    "name": "VerSeriesOnline",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.verseriesonline",
+    "versionName": "14.23",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8058040181507333420",
+      "name": "VerSeriesOnline",
+      "language": "es",
+      "baseUrl": "https://www.verseriesonline.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.verseriesonline-14.23.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.verseriesonline.png"
+    }
+   },
+   {
+    "name": "VoirCartoon",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.voircartoon",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "6593176551595101740",
+      "name": "VoirCartoon",
+      "language": "fr",
+      "baseUrl": "https://voircartoon.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.voircartoon-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.voircartoon.png"
+    }
+   },
+   {
+    "name": "Vostfree",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.vostfree",
+    "versionName": "14.44",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8596049504378147571",
+      "name": "Vostfree",
+      "language": "fr",
+      "baseUrl": "https://vostfree.ws"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.vostfree-14.44.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.vostfree.png"
+    }
+   },
+   {
+    "name": "VVVVID",
+    "packageName": "eu.kanade.tachiyomi.animeextension.it.vvvvid",
+    "versionName": "14.2",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8309061778249307518",
+      "name": "VVVVID",
+      "language": "it",
+      "baseUrl": "https://www.vvvvid.it"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.it.vvvvid-14.2.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.it.vvvvid.png"
+    }
+   },
+   {
+    "name": "WcoAnimeDub",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcoanimedub",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8622868574170180857",
+      "name": "WcoAnimeDub",
+      "language": "en",
+      "baseUrl": "https://www.wcoanimedub.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcoanimedub-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcoanimedub.png"
+    }
+   },
+   {
+    "name": "WcoAnimeSub",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcoanimesub",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "665629163594938512",
+      "name": "WcoAnimeSub",
+      "language": "en",
+      "baseUrl": "https://www.wcoanimesub.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcoanimesub-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcoanimesub.png"
+    }
+   },
+   {
+    "name": "WcoForever",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcoforever",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "5805164799487731673",
+      "name": "WcoForever",
+      "language": "en",
+      "baseUrl": "https://www.wcoforever.net"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcoforever-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcoforever.png"
+    }
+   },
+   {
+    "name": "Wcofun",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcofun",
+    "versionName": "14.26",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "1677488626877212634",
+      "name": "Wcofun",
+      "language": "en",
+      "baseUrl": "https://www.wcoflix.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcofun-14.26.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcofun.png"
+    }
+   },
+   {
+    "name": "WCOStream",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcostream",
+    "versionName": "14.17",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "4144024127778211557",
+      "name": "WCOStream",
+      "language": "en",
+      "baseUrl": "https://www.wcostream.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcostream-14.17.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcostream.png"
+    }
+   },
+   {
+    "name": "WcoTv",
+    "packageName": "eu.kanade.tachiyomi.animeextension.en.wcotv",
+    "versionName": "14.12",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "648702763126013078",
+      "name": "WcoTv",
+      "language": "en",
+      "baseUrl": "https://www.wco.tv"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.en.wcotv-14.12.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.en.wcotv.png"
+    }
+   },
+   {
+    "name": "Wiflix",
+    "packageName": "eu.kanade.tachiyomi.animeextension.fr.wiflix",
+    "versionName": "14.33",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7149332646839704216",
+      "name": "Wiflix",
+      "language": "fr",
+      "baseUrl": "https://flemmix.run"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.fr.wiflix-14.33.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.fr.wiflix.png"
+    }
+   },
+   {
+    "name": "WIT ANIME",
+    "packageName": "eu.kanade.tachiyomi.animeextension.ar.witanime",
+    "versionName": "14.66",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8940958730943730988",
+      "name": "WIT ANIME",
+      "language": "ar",
+      "baseUrl": "https://witanime.cyou"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.ar.witanime-14.66.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.ar.witanime.png"
+    }
+   },
+   {
+    "name": "Xfani",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.xfani",
+    "versionName": "14.9",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "8868273686324481907",
+      "name": "\u7a00\u996d\u52a8\u6f2b",
+      "language": "zh",
+      "baseUrl": "https://anime.xifanacg.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.xfani-14.9.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.xfani.png"
+    }
+   },
+   {
+    "name": "Xiaoxintv",
+    "packageName": "eu.kanade.tachiyomi.animeextension.zh.xiaoxintv",
+    "versionName": "14.3",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7859804793032054884",
+      "name": "\u5c0f\u5b9d\u5f71\u9662",
+      "language": "zh",
+      "baseUrl": "https://ibaotv.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.zh.xiaoxintv-14.3.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.zh.xiaoxintv.png"
+    }
+   },
+   {
+    "name": "Xnxx",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "1853973586604481267",
+      "name": "Xnxx",
+      "language": "all",
+      "baseUrl": "https://www.xnxx.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.xnxx-14.4.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
+    }
+   },
+   {
+    "name": "Xvideos",
+    "packageName": "eu.kanade.tachiyomi.animeextension.all.xvideos",
+    "versionName": "14.4",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "8016727706963226859",
+      "name": "Xvideos",
+      "language": "all",
+      "baseUrl": "https://www.xvideos.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.all.xvideos-14.4.jar",
+     "iconUrl": ""
+    }
+   },
+   {
+    "name": "YoMovies",
+    "packageName": "eu.kanade.tachiyomi.animeextension.hi.yomovies",
+    "versionName": "14.37",
+    "contentWarning": "CONTENT_WARNING_NSFW",
+    "sources": [
+     {
+      "id": "2486904751081872151",
+      "name": "YoMovies",
+      "language": "hi",
+      "baseUrl": "https://yomovies.academy"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.hi.yomovies-14.37.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.hi.yomovies.png"
+    }
+   },
+   {
+    "name": "zeroanime",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.zeroanime",
+    "versionName": "14.17",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "2089287837152010776",
+      "name": "zeroanime",
+      "language": "es",
+      "baseUrl": "https://www4.zeroanime.xyz"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.zeroanime-14.17.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.zeroanime.png"
+    }
+   },
+   {
+    "name": "Zonaleros",
+    "packageName": "eu.kanade.tachiyomi.animeextension.es.zonaleros",
+    "versionName": "14.22",
+    "contentWarning": "CONTENT_WARNING_SAFE",
+    "sources": [
+     {
+      "id": "7487458127391606163",
+      "name": "Zonaleros",
+      "language": "es",
+      "baseUrl": "https://www.zona-leros.com"
+     }
+    ],
+    "resources": {
+     "jarUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/jars/eu.kanade.tachiyomi.animeextension.es.zonaleros-14.22.jar",
+     "iconUrl": "https://raw.githubusercontent.com/SELECT-stupidity-FROM-discord/anime-extensions/repo/icon/eu.kanade.tachiyomi.animeextension.es.zonaleros.png"
+    }
+   }
+  ]
+ }
+}
