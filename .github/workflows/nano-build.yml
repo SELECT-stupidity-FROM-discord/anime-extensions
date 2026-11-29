@@ -115,6 +115,8 @@ jobs:
               if [ -f "$dir/build/nano/extension.jar" ]; then
                 mkdir -p "out/$name"
                 cp "$dir/build/nano/extension.jar" "$dir/build/keiyoushi-source-info.json" "$dir/build/generated/manifests/generateExtensionManifest/AndroidManifest.xml" "out/$name/"
+                # The launcher icon sits in the extension's sources. Some have none, and Nano then shows a letter.
+                cp "$dir/res/mipmap-xxxhdpi/ic_launcher.png" "out/$name/icon.png" 2>/dev/null || true
               else
                 missing="$missing $m"
               fi
