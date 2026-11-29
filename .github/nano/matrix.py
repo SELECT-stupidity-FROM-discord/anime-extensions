@@ -15,6 +15,9 @@ from pathlib import Path
 
 MAX_LIB = int(os.getenv("NANO_MAX_LIB", "14"))
 
+# Loading the upstream script must not leave a .pyc in .github/scripts, which upstream treats as a core change.
+sys.dont_write_bytecode = True
+
 spec = importlib.util.spec_from_file_location("upstream_matrix", Path(__file__).parent.parent / "scripts" / "generate-build-matrices.py")
 upstream = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(upstream)
