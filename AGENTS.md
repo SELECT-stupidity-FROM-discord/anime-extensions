@@ -24,12 +24,12 @@ Module paths are colon-separated and mirror the directory layout: `:src:en:mirur
 
 ### Tests
 
-The repo's only unit tests are in `core/src/test/kotlin/keiyoushi/` (`utils/`, `source/model/`, `source/stream/`), `lib/unpacker/test/kotlin/`
-and `lib/megaextractor/test/`. Extensions have none – they are verified by compiling and running
+The repo's only unit tests are in `core/src/test/kotlin/keiyoushi/` (`utils/`, `source/model/`, `source/stream/`), `lib/unpacker/test/kotlin/`,
+`lib/megaextractor/test/` and `lib/mkvsync/test/`. Extensions have none – they are verified by compiling and running
 against the live site (`CONTRIBUTING.md#submitting-the-changes` ~ `1768`).
 
 ```bash
-./gradlew --continue :core:testDebugUnitTest :lib:unpacker:testDebugUnitTest :lib:megaextractor:testDebugUnitTest
+./gradlew --continue :core:testDebugUnitTest :lib:unpacker:testDebugUnitTest :lib:megaextractor:testDebugUnitTest :lib:mkvsync:testDebugUnitTest
 ./gradlew :core:testDebugUnitTest --tests 'keiyoushi.utils.UrlUtilsTest'
 ```
 
@@ -64,7 +64,7 @@ See `CONTRIBUTING.md` for full rules. Critical for agents:
 - Use `response.parseAs<T>()`, `response.asJsoup()`, `SimpleDateFormat(...).tryParse()`, `element.absUrl("href")` + `setUrlWithoutDomain()`.
 - No hardcoded `User-Agent`, no `Thread.sleep()`, no manual Cloudflare checks, no `buildJsonObject` for requests.
 - Preserve `id` when renaming `name`/`lang`; keep package name stable.
-- `extensions-lib/` holds the compile-only source API stubs (lib 16 plus the lib 17 API Animiru implements).
+- `extensions-lib/` holds the compile-only source API stubs (lib 16 plus the lib 17/18 API Animiru implements).
   App-specific members are marked `@AnimiruOnly` / `@AnikkuOnly`; extensions reach them through
   `keiyoushi.source.AniSource`, and serve streams that need an interceptor with `StreamInterceptor` instead of
   their own local server. See `CONTRIBUTING.md#anikku-and-animiru-anisource`.

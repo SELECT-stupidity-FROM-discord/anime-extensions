@@ -7,17 +7,16 @@ import androidx.annotation.RequiresApi
 import androidx.preference.MultiSelectListPreference
 import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreferenceCompat
+import aniyomi.lib.mkvsync.HlsOffsets
+import aniyomi.lib.mkvsync.MkvSyncInterceptor
 import aniyomi.lib.playlistutils.PlaylistUtils
-import eu.kanade.tachiyomi.animeextension.en.reanime.FlixStreamInterceptor.Companion.decApi
 import eu.kanade.tachiyomi.animeextension.en.reanime.FlixStreamInterceptor.Companion.flixCloudUrl
 import eu.kanade.tachiyomi.animesource.ConfigurableAnimeSource
 import eu.kanade.tachiyomi.animesource.model.AnimeFilterList
 import eu.kanade.tachiyomi.animesource.model.AnimesPage
-import eu.kanade.tachiyomi.animesource.model.ChapterType
 import eu.kanade.tachiyomi.animesource.model.Hoster
 import eu.kanade.tachiyomi.animesource.model.SAnime
 import eu.kanade.tachiyomi.animesource.model.SEpisode
-import eu.kanade.tachiyomi.animesource.model.TimeStamp
 import eu.kanade.tachiyomi.animesource.model.Track
 import eu.kanade.tachiyomi.animesource.model.Video
 import eu.kanade.tachiyomi.network.GET
@@ -33,7 +32,6 @@ import keiyoushi.utils.addListPreference
 import keiyoushi.utils.get
 import keiyoushi.utils.getPreferencesLazy
 import keiyoushi.utils.parseAs
-import keiyoushi.utils.toJsonBody
 import keiyoushi.utils.tryParse
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -44,10 +42,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.buildJsonObject
-import kotlinx.serialization.json.jsonObject
-import kotlinx.serialization.json.jsonPrimitive
-import kotlinx.serialization.json.putJsonObject
 import okhttp3.Headers
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
@@ -109,9 +103,10 @@ abstract class ReAnime :
 
     override fun OkHttpClient.Builder.configureClient(): OkHttpClient.Builder = rateLimit(5)
 
+    private val mkvSync = MkvSyncInterceptor()
     private val flixStream = FlixStreamInterceptor { headers }
 
-    override val streamInterceptors: List<StreamInterceptor> = listOf(flixStream)
+    override val streamInterceptors: List<StreamInterceptor> = listOf(mkvSync, flixStream)
 
     // The source client, so master playlists go through flixStream
     private val playlistUtils by lazy { PlaylistUtils(client, headers) }
@@ -127,6 +122,8 @@ abstract class ReAnime :
 
     private val animeMetaCache by lazy { LruCache<String, AnimeMeta>(64) }
     private val animeMetaMutex = Mutex()
+    private val playlistUrlCache by lazy { LruCache<String, String>(32) }
+    private val hlsOffsetsCache by lazy { LruCache<String, Map<String, Double>>(32) }
 
     private suspend fun fetchAnimeMeta(animeSlug: String): AnimeMeta? {
         animeMetaCache.get(animeSlug)?.let { return it }
@@ -745,7 +742,12 @@ abstract class ReAnime :
 
         parsed.servers.forEach { server ->
             if (isAudioExcluded(server.dataType, server.hardsub)) return@forEach
-            val dataLink = server.dataLink ?: return@forEach
+            val rawDataLink = server.dataLink ?: return@forEach
+            val dataLink = if (server.dataType == "dub" && !rawDataLink.contains("a=1")) {
+                rawDataLink.toHttpUrl().newBuilder().setQueryParameter("a", "1").build().toString()
+            } else {
+                rawDataLink
+            }
             val serverName = if (server.hardsub) "H-SUB" else server.serverName
             val label = buildString {
                 append(audioTagOf(server.dataType, server.hardsub))
@@ -767,7 +769,12 @@ abstract class ReAnime :
             parsed.servers.forEach { server ->
                 val serverName = if (server.hardsub) "H-SUB" else server.serverName
                 if (isAudioExcluded(server.dataType, server.hardsub) || isExcluded(serverName, " Download")) return@forEach
-                val dataLink = server.dataLink?.takeIf { EMBED_AID_REGEX.containsMatchIn(it) } ?: return@forEach
+                val rawDataLink = server.dataLink?.takeIf { EMBED_AID_REGEX.containsMatchIn(it) } ?: return@forEach
+                val dataLink = if (server.dataType == "dub" && !rawDataLink.contains("a=1")) {
+                    rawDataLink.toHttpUrl().newBuilder().setQueryParameter("a", "1").build().toString()
+                } else {
+                    rawDataLink
+                }
 
                 val label = buildString {
                     append(audioTagOf(server.dataType, server.hardsub))
@@ -803,7 +810,8 @@ abstract class ReAnime :
 
     private val ddlHeaders: Headers
         get() = headers.newBuilder()
-            .set("Accept", "*/*")
+            .set("Accept", "application/json, text/plain, */*")
+            .set("Origin", flixCloudUrl)
             .set("Referer", "$flixCloudUrl/")
             .build()
 
@@ -821,12 +829,17 @@ abstract class ReAnime :
                 val aid = EMBED_AID_REGEX.find(dataLink)?.groupValues?.get(1) ?: return emptyList()
                 val ddlData = FlixCloudDdl.fetchMetadata(client, ddlHeaders, aid, dataLink) ?: return emptyList()
                 val rawResolution = ddlData.resolution?.takeIf { it != "null" && it.isNotBlank() }
-                val videoTitle = if (rawResolution != null) "$rawResolution MKV" else "MKV"
+                val sizeStr = ddlData.sizeHuman?.takeIf { it != "null" && it.isNotBlank() }
+                val videoTitle = buildString {
+                    append(rawResolution ?: "MKV")
+                    if (rawResolution != null) append(" MKV")
+                    if (sizeStr != null) append(" • $sizeStr")
+                }
 
                 val video = Video(
                     videoUrl = "",
                     videoTitle = videoTitle,
-                    internalData = "mkv_flixcloud_res::${ddlData.base}|||${ddlData.fileId}|||${ddlData.token}|||${ddlData.resolution}",
+                    internalData = "mkv_flixcloud_res::${ddlData.base}|||${ddlData.fileId}|||${ddlData.token}|||${ddlData.resolution}|||$dataLink",
                     initialized = false,
                 )
 
@@ -860,10 +873,6 @@ abstract class ReAnime :
             .set("Accept", "*/*")
             .set("Origin", flixCloudUrl)
             .set("Referer", "$flixCloudUrl/")
-            .build()
-
-        val decHeaders = headers.newBuilder()
-            .set("Accept", "*/*")
             .build()
 
         return try {
@@ -904,7 +913,7 @@ abstract class ReAnime :
 
             val rawJson = json5ToJson(dataMatch.groupValues[1])
 
-            // Parse the embed data for subtitles + chapters (before stripping them for enc-dec)
+            // Parse the embed data for subtitles + chapters
             val embedDataDto = try {
                 rawJson.parseAs<FlixcloudEmbedDataDto>()
             } catch (_: Exception) {
@@ -912,6 +921,7 @@ abstract class ReAnime :
             }
 
             val subtitleTracks = embedDataDto.subtitles
+                ?.sortedByDescending { it.default }
                 ?.mapNotNull { sub ->
                     if (!sub.url.startsWith("https://")) return@mapNotNull null
                     Track(sub.url, sub.language ?: "Unknown")
@@ -929,81 +939,17 @@ abstract class ReAnime :
                 }
             }
 
-            // Strip subtitles/chapters from the payload (enc-dec.app doesn't need them)
-            val embedData = try {
-                val obj = rawJson.parseAs<JsonObject>().toMutableMap()
-                obj.remove("subtitles")
-                obj.remove("intro_chapter")
-                obj.remove("outro_chapter")
-                JsonObject(obj).toString()
-            } catch (_: Exception) {
-                rawJson
-            }
-
-            // Step 2: Get Token
-            val tokenPayload = """{"data":$embedData}"""
-            val tokenDto = client.newCall(
-                Request.Builder()
-                    .url("$decApi/dec-flixcloud?type=token")
-                    .post(tokenPayload.toJsonBody())
-                    .headers(decHeaders)
-                    .build(),
-            ).awaitSuccess().use { it.parseAs<DecFlixCloudTokenResponseDto>() }
-
-            if (tokenDto.status != 200 || tokenDto.result == null) return emptyList()
-
-            // Step 3: Fetch encrypted stream
-            val m3u8Body = client.get("$flixCloudUrl/api/m3u8/${tokenDto.result.token}", flixHeaders).body.string()
-
-            val m3u8JsonElement = try {
-                m3u8Body.parseAs<JsonObject>()
-            } catch (_: Exception) {
-                return emptyList()
-            }
-
-            // Step 4: Decrypt Stream
-            val streamPayload = buildJsonObject {
-                putJsonObject("data") {
-                    put("context", tokenDto.result.context)
-                    put("stream_response", m3u8JsonElement.jsonObject)
-                }
-            }.toString()
-
-            val streamDto = client.newCall(
-                Request.Builder()
-                    .url("$decApi/dec-flixcloud?type=stream")
-                    .post(streamPayload.toJsonBody())
-                    .headers(decHeaders)
-                    .build(),
-            ).awaitSuccess().use { it.parseAs<DecFlixCloudStreamResponseDto>() }
-
-            if (streamDto.status != 200 || streamDto.result == null) return emptyList()
-
-            val streamUrl = streamDto.result.stream
-            val wPayload = streamDto.result.context["w_payload"]?.jsonPrimitive?.content
-                ?: return emptyList()
-
-            // Step 5: Real playlist url; AniSource plays it through the stream proxy
-            val playlistUrl = flixStream.streamUrl(streamUrl, wPayload, xorMask)
+            // Step 2: Fetch and decrypt the playlist url
+            val playlistUrl = registerPlaylist(dataLink, rawJson, flixHeaders, xorMask)
 
             // Cache skip times for this episode
             skipTimesCache.put(playlistUrl, skipTimes)
 
-            // Step 6: Pass to PlaylistUtils
-            // Build TimeStamps for Aniyomi's skip button
-            val skipTimeStamps = buildList {
-                skipTimes.introStart?.let { start ->
-                    skipTimes.introEnd?.let { end ->
-                        add(TimeStamp(start.toDouble(), end.toDouble(), name = "Intro", type = ChapterType.Opening))
-                    }
-                }
-                skipTimes.outroStart?.let { start ->
-                    skipTimes.outroEnd?.let { end ->
-                        add(TimeStamp(start.toDouble(), end.toDouble(), name = "Outro", type = ChapterType.Ending))
-                    }
-                }
-            }
+            // Step 3: Pass to PlaylistUtils
+            // Build TimeStamps and chapters from embed data
+            val timestamps = embedDataDto.toTimestamps()
 
+            val isDub = label.contains("[Dub]", true)
             val videos = playlistUtils.extractFromHls(
                 playlistUrl = playlistUrl,
                 referer = flixCloudUrl,
@@ -1013,7 +959,13 @@ abstract class ReAnime :
                 subtitleList = subtitleTracks,
             ).map { video ->
                 video.copy(
-                    timestamps = skipTimeStamps.ifEmpty { video.timestamps },
+                    videoUrl = if (video.audioTracks.isEmpty()) {
+                        video.videoUrl
+                    } else {
+                        flixStream.variantUrl(playlistUrl, video.videoUrl, if (isDub) "English" else "Native")
+                    },
+                    audioTracks = emptyList(),
+                    timestamps = timestamps.ifEmpty { video.timestamps },
                     internalData = embedDataDto.thumbnailsVtt?.let { THUMBNAILS_PREFIX + it } ?: video.internalData,
                 )
             }
@@ -1071,6 +1023,9 @@ abstract class ReAnime :
             )
 
             val fileUrl = FlixCloudDdl.resolveUrl(client, ddlHeaders, ddlData) ?: return null
+            parts.getOrNull(4)?.takeIf(String::isNotBlank)?.let { dataLink ->
+                mkvSync.sync(fileUrl, ddlHeaders) { fetchHlsOffsets(dataLink) }
+            }
 
             return video.copy(
                 videoUrl = fileUrl,
@@ -1080,6 +1035,38 @@ abstract class ReAnime :
             )
         }
         return video
+    }
+
+    /** The two audio versions of an episode share one embed. */
+    private fun embedKey(dataLink: String): String = dataLink.toHttpUrl().newBuilder().removeAllQueryParameters("a").build().toString()
+
+    /** Playlist url of an embed's data, which AniSource plays through the stream proxy from now on. */
+    private suspend fun registerPlaylist(dataLink: String, embedJson: String, flixHeaders: Headers, xorMask: ByteArray): String {
+        val decryptor = FlixCloudDecryptor(embedJson.parseAs<JsonObject>())
+        val playlistUrl = client.get("$flixCloudUrl/api/m3u8/${decryptor.token}", flixHeaders).use {
+            decryptor.decryptStreamUrl(it.parseAs<JsonObject>())
+        }
+        flixStream.register(playlistUrl, decryptor.playlistKey, xorMask)
+        playlistUrlCache.put(embedKey(dataLink), playlistUrl)
+        return playlistUrl
+    }
+
+    /** When each audio language starts in the HLS version of a direct MKV, see [MkvSyncInterceptor.sync]. */
+    private suspend fun fetchHlsOffsets(dataLink: String): Map<String, Double> {
+        val key = embedKey(dataLink)
+        hlsOffsetsCache.get(key)?.let { return it }
+        val flixHeaders = ddlHeaders.newBuilder().set("Accept", "*/*").build()
+        // Empty when the cached url has expired
+        var offsets = playlistUrlCache.get(key)?.let { HlsOffsets.probe(client, it, flixHeaders) }.orEmpty()
+        if (offsets.isEmpty()) {
+            val html = client.get(dataLink, flixHeaders).use { it.body.string() }
+            val embedJson = json5ToJson(EMBED_DATA_REGEX.find(html)!!.groupValues[1])
+            // The stream proxy has its own mask for when none is saved
+            val playlistUrl = registerPlaylist(dataLink, embedJson, flixHeaders, loadSavedXorMask() ?: ByteArray(0))
+            offsets = HlsOffsets.probe(client, playlistUrl, flixHeaders)
+        }
+        if (offsets.isNotEmpty()) hlsOffsetsCache.put(key, offsets)
+        return offsets
     }
 
     /**
